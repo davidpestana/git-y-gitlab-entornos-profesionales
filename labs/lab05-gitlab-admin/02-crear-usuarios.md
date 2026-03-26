@@ -17,8 +17,8 @@ Crear dos usuarios desarrolladores, añadirlos al grupo **equipo-desarrollo** co
    - **Name:** `Ana García`
    - **Username:** `desarrollador1`
    - **Email:** `dev1@formacion.local`
-   - **Password:** `Dev1Pass2024!`
-   - **Confirm password:** `Dev1Pass2024!`
+   - **Password:** `D3v1P4ss2024!`
+   - **Confirm password:** `D3v1P4ss2024!`
 2. Haz clic en **Create user**.
 
 ### 3. Crear el usuario desarrollador2
